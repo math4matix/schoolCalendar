@@ -16,17 +16,6 @@ LOCATION:sala gimnastyczna_1
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:biologia
-DTSTART;TZID=Europe/Warsaw:20261201T072000
-DTEND;TZID=Europe/Warsaw:20261201T080500
-DTSTAMP:20261201T062000Z
-UID:632d0551f990986a@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Czosnowski Mikołaj\nKlasa/grupa: 3 PT\nNumer lekc
- ji: 1
-LOCATION:201 biologiczna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:programowanie aplikacji internetowych
 DTSTART;TZID=Europe/Warsaw:20261202T072000
 DTEND;TZID=Europe/Warsaw:20261202T080500
@@ -101,17 +90,6 @@ LOCATION:103 polonistyczna
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:geografia
-DTSTART;TZID=Europe/Warsaw:20261130T090500
-DTEND;TZID=Europe/Warsaw:20261130T095000
-DTSTAMP:20261130T080500Z
-UID:5595ba9446c58989@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Natunewicz Marta\nKlasa/grupa: 3 PT\nNumer lekcji:
-  3
-LOCATION:206 matematyczna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:edukacja obywatelska
 DTSTART;TZID=Europe/Warsaw:20261201T090500
 DTEND;TZID=Europe/Warsaw:20261201T095000
@@ -152,27 +130,6 @@ UID:da4f80a341476ce6@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Marcinkowska Renata\nKlasa/grupa: 3 PT\nNumer lekc
  ji: 3
 LOCATION:103 polonistyczna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:fizyka
-DTSTART;TZID=Europe/Warsaw:20261130T100000
-DTEND;TZID=Europe/Warsaw:20261130T104500
-DTSTAMP:20261130T090000Z
-UID:6be706338e9ab794@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Pacanowski Sebastian\nKlasa/grupa: 3 PT\nNumer lek
- cji: 4
-LOCATION:210 fizyczna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:matematyka
-DTSTART;TZID=Europe/Warsaw:20261201T100000
-DTEND;TZID=Europe/Warsaw:20261201T104500
-DTSTAMP:20261201T090000Z
-UID:1a44b2a01fdeda8e@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Stasiak Marcin\nKlasa/grupa: 3 PT\nNumer lekcji: 4
-LOCATION:206 matematyczna
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -325,17 +282,6 @@ LOCATION:206 matematyczna
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:zajęcia z wychowawcą
-DTSTART;TZID=Europe/Warsaw:20261202T140500
-DTEND;TZID=Europe/Warsaw:20261202T145000
-DTSTAMP:20261202T130500Z
-UID:935354c25063a57d@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Natunewicz Marta\nKlasa/grupa: 3 PT\nNumer lekcji:
-  8
-LOCATION:22 prac foto/ogólna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:chemia
 DTSTART;TZID=Europe/Warsaw:20261203T140500
 DTEND;TZID=Europe/Warsaw:20261203T145000
@@ -399,6 +345,53 @@ DESCRIPTION:Nauczyciel: Proch Jakub\nKlasa/grupa: 3 3PT r1 3IT r1\nNumer l
  ekcji: 9
 LOCATION:104 polonistyczna
 STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:geografia
+DTSTART;TZID=Europe/Warsaw:20261130T090500
+DTEND;TZID=Europe/Warsaw:20261130T095000
+DTSTAMP:20261130T080500Z
+UID:5595ba9446c58989@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 3
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:fizyka
+DTSTART;TZID=Europe/Warsaw:20261130T100000
+DTEND;TZID=Europe/Warsaw:20261130T104500
+DTSTAMP:20261130T090000Z
+UID:6be706338e9ab794@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 4
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:matematyka
+DTSTART;TZID=Europe/Warsaw:20261201T100000
+DTEND;TZID=Europe/Warsaw:20261201T104500
+DTSTAMP:20261201T090000Z
+UID:1a44b2a01fdeda8e@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 4
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:biologia
+DTSTART;TZID=Europe/Warsaw:20261201T072000
+DTEND;TZID=Europe/Warsaw:20261201T080500
+DTSTAMP:20261201T062000Z
+UID:632d0551f990986a@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Czosnowski Mikołaj\nKlasa/grupa: 3 PT\nNumer lekc
+ ji: 1
+LOCATION:105 językowa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:zajęcia z wychowawcą
+DTSTART;TZID=Europe/Warsaw:20261202T140500
+DTEND;TZID=Europe/Warsaw:20261202T145000
+DTSTAMP:20261202T130500Z
+UID:935354c25063a57d@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 8
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:projektowanie i inżynieria oprogramowania
