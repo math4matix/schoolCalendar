@@ -27,16 +27,6 @@ LOCATION:102b prac inform
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:informatyka
-DTSTART;TZID=Europe/Warsaw:20261204T072000
-DTEND;TZID=Europe/Warsaw:20261204T080500
-DTSTAMP:20261204T062000Z
-UID:c35fdfb0734325ae@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Adamek Anna\nKlasa/grupa: 3 PT\nNumer lekcji: 1
-LOCATION:018 prac inform
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:edukacja zdrowotna
 DTSTART;TZID=Europe/Warsaw:20261130T081000
 DTEND;TZID=Europe/Warsaw:20261130T085500
@@ -65,17 +55,6 @@ UID:e8810b813b7aac7b@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Frąckowiak Damian\nKlasa/grupa: 3 PT a2\nNumer le
  kcji: 2
 LOCATION:102b prac inform
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:język hiszpański
-DTSTART;TZID=Europe/Warsaw:20261203T081000
-DTEND;TZID=Europe/Warsaw:20261203T085500
-DTSTAMP:20261203T071000Z
-UID:4b9ebd2a32c382d8@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Mandelt Bogumiła\nKlasa/grupa: 3 2ETT h1 2FT h2 2
- PT h1\nNumer lekcji: 2
-LOCATION:109 matematyczna
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -111,17 +90,6 @@ LOCATION:028 prac sieci
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:język hiszpański
-DTSTART;TZID=Europe/Warsaw:20261203T090500
-DTEND;TZID=Europe/Warsaw:20261203T095000
-DTSTAMP:20261203T080500Z
-UID:e0c1f401cfc3127f@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Mandelt Bogumiła\nKlasa/grupa: 3 2ETT h1 2FT h2 2
- PT h1\nNumer lekcji: 3
-LOCATION:109 matematyczna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:język polski
 DTSTART;TZID=Europe/Warsaw:20261204T090500
 DTEND;TZID=Europe/Warsaw:20261204T095000
@@ -154,16 +122,6 @@ LOCATION:018 prac inform
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:informatyka
-DTSTART;TZID=Europe/Warsaw:20261204T100000
-DTEND;TZID=Europe/Warsaw:20261204T104500
-DTSTAMP:20261204T090000Z
-UID:510b7e068b408fa8@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Adamek Anna\nKlasa/grupa: 3 PT\nNumer lekcji: 4
-LOCATION:018 prac inform
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:programowanie obiektowe
 DTSTART;TZID=Europe/Warsaw:20261130T110000
 DTEND;TZID=Europe/Warsaw:20261130T114500
@@ -182,17 +140,6 @@ DTSTAMP:20261202T100000Z
 UID:94075541529511c5@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Adamek Anna\nKlasa/grupa: 3 PT\nNumer lekcji: 5
 LOCATION:015 prac inform
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:język angielski
-DTSTART;TZID=Europe/Warsaw:20261203T110000
-DTEND;TZID=Europe/Warsaw:20261203T114500
-DTSTAMP:20261203T100000Z
-UID:5bf51519e79d468f@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Kudlińska Monika\nKlasa/grupa: 3 PT a2\nNumer lek
- cji: 5
-LOCATION:02 przedmioty zawodowe
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -325,17 +272,6 @@ LOCATION:siłownia_2
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:język angielski
-DTSTART;TZID=Europe/Warsaw:20261203T150000
-DTEND;TZID=Europe/Warsaw:20261203T154500
-DTSTAMP:20261203T140000Z
-UID:6d54f61e38048e47@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Kudlińska Monika\nKlasa/grupa: 3 PT a2\nNumer lek
- cji: 9
-LOCATION:022 multimedialna
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:religia
 DTSTART;TZID=Europe/Warsaw:20261204T150000
 DTEND;TZID=Europe/Warsaw:20261204T154500
@@ -409,6 +345,68 @@ DTEND;TZID=Europe/Warsaw:20261203T134500
 DTSTAMP:20261203T120000Z
 UID:75d18511e4d46641@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Klasa/grupa: 3 PT a2\nNumer lekcji: 7
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:język hiszpański
+DTSTART;TZID=Europe/Warsaw:20261203T081000
+DTEND;TZID=Europe/Warsaw:20261203T085500
+DTSTAMP:20261203T071000Z
+UID:4b9ebd2a32c382d8@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Mandelt Bogumiła\nKlasa/grupa: 3 2ETT h1 2FT h2 2
+ PT h1\nNumer lekcji: 2
+LOCATION:20
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:język hiszpański
+DTSTART;TZID=Europe/Warsaw:20261203T090500
+DTEND;TZID=Europe/Warsaw:20261203T095000
+DTSTAMP:20261203T080500Z
+UID:e0c1f401cfc3127f@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Mandelt Bogumiła\nKlasa/grupa: 3 2ETT h1 2FT h2 2
+ PT h1\nNumer lekcji: 3
+LOCATION:20
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:język angielski
+DTSTART;TZID=Europe/Warsaw:20261203T110000
+DTEND;TZID=Europe/Warsaw:20261203T114500
+DTSTAMP:20261203T100000Z
+UID:5bf51519e79d468f@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Kudlińska Monika\nKlasa/grupa: 3 PT a2\nNumer lek
+ cji: 5
+LOCATION:04 językowa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:język angielski
+DTSTART;TZID=Europe/Warsaw:20261203T150000
+DTEND;TZID=Europe/Warsaw:20261203T154500
+DTSTAMP:20261203T140000Z
+UID:6d54f61e38048e47@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Kudlińska Monika\nKlasa/grupa: 3 PT a2\nNumer lek
+ cji: 9
+LOCATION:105 językowa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:informatyka
+DTSTART;TZID=Europe/Warsaw:20261204T072000
+DTEND;TZID=Europe/Warsaw:20261204T080500
+DTSTAMP:20261204T062000Z
+UID:c35fdfb0734325ae@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 1
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:informatyka
+DTSTART;TZID=Europe/Warsaw:20261204T100000
+DTEND;TZID=Europe/Warsaw:20261204T104500
+DTSTAMP:20261204T090000Z
+UID:510b7e068b408fa8@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 4
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
