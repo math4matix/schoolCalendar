@@ -240,17 +240,6 @@ LOCATION:211 chemiczna
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:wychowanie fizyczne
-DTSTART;TZID=Europe/Warsaw:20261204T140500
-DTEND;TZID=Europe/Warsaw:20261204T145000
-DTSTAMP:20261204T130500Z
-UID:1996211616e05985@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Nauczyciel: Konieczny Maciej\nKlasa/grupa: 3 PT\nNumer lekcji:
-  8
-LOCATION:sala gimnastyczna_1
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:matematyka
 DTSTART;TZID=Europe/Warsaw:20261130T150000
 DTEND;TZID=Europe/Warsaw:20261130T154500
@@ -401,12 +390,23 @@ DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 1
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:informatyka
+SUMMARY:ZASTĘPSTWO: wychowanie fizyczne
 DTSTART;TZID=Europe/Warsaw:20261204T100000
 DTEND;TZID=Europe/Warsaw:20261204T104500
 DTSTAMP:20261204T090000Z
-UID:510b7e068b408fa8@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 4
+UID:1b17e90f8bb49cb1@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Konieczny Maciej\nKlasa/grupa: 3 PT\nNumer lekcji:
+  4
+LOCATION:sala gimnastyczna_1
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:wychowanie fizyczne
+DTSTART;TZID=Europe/Warsaw:20261204T140500
+DTEND;TZID=Europe/Warsaw:20261204T145000
+DTSTAMP:20261204T130500Z
+UID:1996211616e05985@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 8
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
