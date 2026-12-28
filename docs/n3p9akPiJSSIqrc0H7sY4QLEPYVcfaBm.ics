@@ -6,10 +6,10 @@ X-WR-CALNAME:Plan lekcji
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 SUMMARY:wychowanie fizyczne
-DTSTART;TZID=Europe/Warsaw:20261221T072000
-DTEND;TZID=Europe/Warsaw:20261221T080500
-DTSTAMP:20261221T062000Z
-UID:5f9867b03581d36c@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T072000
+DTEND;TZID=Europe/Warsaw:20270104T080500
+DTSTAMP:20270104T062000Z
+UID:3e2b60d834122616@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Konieczny Maciej\nKlasa/grupa: 3 PT\nNumer lekcji:
   1
 LOCATION:sala gimnastyczna_1
@@ -17,138 +17,249 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:edukacja zdrowotna
-DTSTART;TZID=Europe/Warsaw:20261221T081000
-DTEND;TZID=Europe/Warsaw:20261221T085500
-DTSTAMP:20261221T071000Z
-UID:6794103381a57efc@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T081000
+DTEND;TZID=Europe/Warsaw:20270104T085500
+DTSTAMP:20270104T071000Z
+UID:f86dee5bcb8ecc53@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Gołuch Jacek\nKlasa/grupa: 3 PT\nNumer lekcji: 2
 LOCATION:19
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:język hiszpański
+DTSTART;TZID=Europe/Warsaw:20270108T081000
+DTEND;TZID=Europe/Warsaw:20270108T085500
+DTSTAMP:20270108T071000Z
+UID:82fb7e436389086b@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Mandelt Bogumiła\nKlasa/grupa: 3 2ETT h1 2FT h2 2
+ PT h1\nNumer lekcji: 2
+LOCATION:04 językowa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:historia
-DTSTART;TZID=Europe/Warsaw:20261221T090500
-DTEND;TZID=Europe/Warsaw:20261221T095000
-DTSTAMP:20261221T080500Z
-UID:8d376da9a227a2f0@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T090500
+DTEND;TZID=Europe/Warsaw:20270104T095000
+DTSTAMP:20270104T080500Z
+UID:d2c5e012f8954c29@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Osiński Jacek\nKlasa/grupa: 3 PT\nNumer lekcji: 3
 LOCATION:208 historyczna
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:informatyka
+DTSTART;TZID=Europe/Warsaw:20270105T090500
+DTEND;TZID=Europe/Warsaw:20270105T095000
+DTSTAMP:20270105T080500Z
+UID:387aea8e01652d2c@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Adamek Anna\nKlasa/grupa: 3 PT\nNumer lekcji: 3
+LOCATION:015 prac inform
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:język hiszpański
+DTSTART;TZID=Europe/Warsaw:20270108T090500
+DTEND;TZID=Europe/Warsaw:20270108T095000
+DTSTAMP:20270108T080500Z
+UID:20a4e9b64ada7435@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Mandelt Bogumiła\nKlasa/grupa: 3 2ETT h1 2FT h2 2
+ PT h1\nNumer lekcji: 3
+LOCATION:04 językowa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:programowanie obiektowe
-DTSTART;TZID=Europe/Warsaw:20261221T100000
-DTEND;TZID=Europe/Warsaw:20261221T104500
-DTSTAMP:20261221T090000Z
-UID:322aec27694b65b4@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T100000
+DTEND;TZID=Europe/Warsaw:20270104T104500
+DTSTAMP:20270104T090000Z
+UID:8d8557a2b33dc048@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Telicki Andrzej\nKlasa/grupa: 3 PT a2\nNumer lekcj
  i: 4
 LOCATION:016 prac inform
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:fizyka
+DTSTART;TZID=Europe/Warsaw:20270105T100000
+DTEND;TZID=Europe/Warsaw:20270105T104500
+DTSTAMP:20270105T090000Z
+UID:26e30ad047633b7e@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Pacanowski Sebastian\nKlasa/grupa: 3 PT\nNumer lek
+ cji: 4
+LOCATION:210 fizyczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:zajęcia z wychowawcą
+DTSTART;TZID=Europe/Warsaw:20270108T100000
+DTEND;TZID=Europe/Warsaw:20270108T104500
+DTSTAMP:20270108T090000Z
+UID:6a1c3f5baa0a5de1@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Natunewicz Marta\nKlasa/grupa: 3 PT\nNumer lekcji:
+  4
+LOCATION:209 polonistyczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:programowanie obiektowe
-DTSTART;TZID=Europe/Warsaw:20261221T110000
-DTEND;TZID=Europe/Warsaw:20261221T114500
-DTSTAMP:20261221T100000Z
-UID:a20c5fdc9320b077@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T110000
+DTEND;TZID=Europe/Warsaw:20270104T114500
+DTSTAMP:20270104T100000Z
+UID:13eaa1ded0612355@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Telicki Andrzej\nKlasa/grupa: 3 PT a2\nNumer lekcj
  i: 5
 LOCATION:016 prac inform
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:edukacja obywatelska
+DTSTART;TZID=Europe/Warsaw:20270105T110000
+DTEND;TZID=Europe/Warsaw:20270105T114500
+DTSTAMP:20270105T100000Z
+UID:3333e9692b0c299d@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Osiński Jacek\nKlasa/grupa: 3 PT\nNumer lekcji: 5
+LOCATION:208 historyczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:chemia
+DTSTART;TZID=Europe/Warsaw:20270108T110000
+DTEND;TZID=Europe/Warsaw:20270108T114500
+DTSTAMP:20270108T100000Z
+UID:76d6882b6d9dbcce@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Janeba-Bartoszewicz Edyta\nKlasa/grupa: 3 PT\nNume
+ r lekcji: 5
+LOCATION:211 chemiczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:programowanie aplikacji desktopowych
-DTSTART;TZID=Europe/Warsaw:20261221T115500
-DTEND;TZID=Europe/Warsaw:20261221T124000
-DTSTAMP:20261221T105500Z
-UID:2d02f583493a2beb@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T115500
+DTEND;TZID=Europe/Warsaw:20270104T124000
+DTSTAMP:20270104T105500Z
+UID:b22a2feb4090ab5b@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Stolarski Damian\nKlasa/grupa: 3 PT a2\nNumer lekc
  ji: 6
 LOCATION:014 prac inform
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:matematyka
+DTSTART;TZID=Europe/Warsaw:20270105T115500
+DTEND;TZID=Europe/Warsaw:20270105T124000
+DTSTAMP:20270105T105500Z
+UID:97b337fa3917431f@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Smarsz Grzegorz\nKlasa/grupa: 3 PT\nNumer lekcji: 
+ 6
+LOCATION:201 biologiczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:projektowanie i inżynieria oprogramowania
+DTSTART;TZID=Europe/Warsaw:20270108T115500
+DTEND;TZID=Europe/Warsaw:20270108T124000
+DTSTAMP:20270108T105500Z
+UID:ba5572e0f5aa6b6f@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Jurczyk-Maciuszonek Magdalena\nKlasa/grupa: 3 PT a
+ 2\nNumer lekcji: 6
+LOCATION:24 prac inform
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:programowanie aplikacji desktopowych
-DTSTART;TZID=Europe/Warsaw:20261221T130000
-DTEND;TZID=Europe/Warsaw:20261221T134500
-DTSTAMP:20261221T120000Z
-UID:3a3b8c46caf5c5b5@zslpoznan.mobidziennik-calendar
+DTSTART;TZID=Europe/Warsaw:20270104T130000
+DTEND;TZID=Europe/Warsaw:20270104T134500
+DTSTAMP:20270104T120000Z
+UID:23fe3ce33323b29a@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Stolarski Damian\nKlasa/grupa: 3 PT a2\nNumer lekc
  ji: 7
 LOCATION:014 prac inform
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:informatyka
-DTSTART;TZID=Europe/Warsaw:20261222T090500
-DTEND;TZID=Europe/Warsaw:20261222T095000
-DTSTAMP:20261222T080500Z
-UID:d762531b03f53a40@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 3
-STATUS:CANCELLED
+SUMMARY:język angielski
+DTSTART;TZID=Europe/Warsaw:20270105T130000
+DTEND;TZID=Europe/Warsaw:20270105T134500
+DTSTAMP:20270105T120000Z
+UID:66bed7d065ce477a@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Nowak Wiktor\nKlasa/grupa: 3 PT\nNumer lekcji: 7
+LOCATION:022 multimedialna
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:fizyka
-DTSTART;TZID=Europe/Warsaw:20261222T100000
-DTEND;TZID=Europe/Warsaw:20261222T104500
-DTSTAMP:20261222T090000Z
-UID:619491150d895130@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 4
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:edukacja obywatelska
-DTSTART;TZID=Europe/Warsaw:20261222T110000
-DTEND;TZID=Europe/Warsaw:20261222T114500
-DTSTAMP:20261222T100000Z
-UID:2b5b54f44d42eef4@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 5
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:matematyka
-DTSTART;TZID=Europe/Warsaw:20261222T115500
-DTEND;TZID=Europe/Warsaw:20261222T124000
-DTSTAMP:20261222T105500Z
-UID:3843c53f21fab9b1@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 6
-STATUS:CANCELLED
+SUMMARY:projektowanie i inżynieria oprogramowania
+DTSTART;TZID=Europe/Warsaw:20270108T130000
+DTEND;TZID=Europe/Warsaw:20270108T134500
+DTSTAMP:20270108T120000Z
+UID:2819f0159863eb74@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Jurczyk-Maciuszonek Magdalena\nKlasa/grupa: 3 PT a
+ 2\nNumer lekcji: 7
+LOCATION:24 prac inform
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:język angielski
-DTSTART;TZID=Europe/Warsaw:20261222T130000
-DTEND;TZID=Europe/Warsaw:20261222T134500
-DTSTAMP:20261222T120000Z
-UID:f60a6673e183c1ef@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 7
-STATUS:CANCELLED
+DTSTART;TZID=Europe/Warsaw:20270105T140500
+DTEND;TZID=Europe/Warsaw:20270105T145000
+DTSTAMP:20270105T130500Z
+UID:7aa12371f684f297@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Nowak Wiktor\nKlasa/grupa: 3 PT\nNumer lekcji: 8
+LOCATION:022 multimedialna
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:język angielski
-DTSTART;TZID=Europe/Warsaw:20261222T140500
-DTEND;TZID=Europe/Warsaw:20261222T145000
-DTSTAMP:20261222T130500Z
-UID:34f77202fe5c4293@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 8
-STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:matematyka
-DTSTART;TZID=Europe/Warsaw:20261222T150000
-DTEND;TZID=Europe/Warsaw:20261222T154500
-DTSTAMP:20261222T140000Z
-UID:59c323a36964824a@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 9
-STATUS:CANCELLED
+SUMMARY:język polski
+DTSTART;TZID=Europe/Warsaw:20270108T140500
+DTEND;TZID=Europe/Warsaw:20270108T145000
+DTSTAMP:20270108T130500Z
+UID:00025c59fb30378a@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Marcinkowska Renata\nKlasa/grupa: 3 PT\nNumer lekc
+ ji: 8
+LOCATION:103 polonistyczna
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:matematyka
-DTSTART;TZID=Europe/Warsaw:20261222T155500
-DTEND;TZID=Europe/Warsaw:20261222T164000
-DTSTAMP:20261222T145500Z
-UID:ab184921f263aab7@zslpoznan.mobidziennik-calendar
-DESCRIPTION:Klasa/grupa: 3 PT\nNumer lekcji: 10
-STATUS:CANCELLED
+DTSTART;TZID=Europe/Warsaw:20270105T150000
+DTEND;TZID=Europe/Warsaw:20270105T154500
+DTSTAMP:20270105T140000Z
+UID:927ae1c5217e1e4c@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Smarsz Grzegorz\nKlasa/grupa: 3 PT\nNumer lekcji: 
+ 9
+LOCATION:206 matematyczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:matematyka
+DTSTART;TZID=Europe/Warsaw:20270108T150000
+DTEND;TZID=Europe/Warsaw:20270108T154500
+DTSTAMP:20270108T140000Z
+UID:943c0c9dbc126b62@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Smarsz Grzegorz\nKlasa/grupa: 3 PT\nNumer lekcji: 
+ 9
+LOCATION:206 matematyczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:matematyka
+DTSTART;TZID=Europe/Warsaw:20270105T155500
+DTEND;TZID=Europe/Warsaw:20270105T164000
+DTSTAMP:20270105T145500Z
+UID:21cb13d0f1d9dc7e@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Smarsz Grzegorz\nKlasa/grupa: 3 PT\nNumer lekcji: 
+ 10
+LOCATION:206 matematyczna
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:matematyka
+DTSTART;TZID=Europe/Warsaw:20270108T155500
+DTEND;TZID=Europe/Warsaw:20270108T164000
+DTSTAMP:20270108T145500Z
+UID:8e437bf51aee0be6@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Smarsz Grzegorz\nKlasa/grupa: 3 PT\nNumer lekcji: 
+ 10
+LOCATION:206 matematyczna
+STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
