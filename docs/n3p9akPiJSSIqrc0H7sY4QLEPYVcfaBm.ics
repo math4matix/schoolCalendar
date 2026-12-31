@@ -26,6 +26,16 @@ LOCATION:19
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:informatyka
+DTSTART;TZID=Europe/Warsaw:20270105T081000
+DTEND;TZID=Europe/Warsaw:20270105T085500
+DTSTAMP:20270105T071000Z
+UID:33b3c711ff4dc9fc@zslpoznan.mobidziennik-calendar
+DESCRIPTION:Nauczyciel: Adamek Anna\nKlasa/grupa: 3 PT\nNumer lekcji: 2
+LOCATION:015 prac inform
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:język hiszpański
 DTSTART;TZID=Europe/Warsaw:20270108T081000
 DTEND;TZID=Europe/Warsaw:20270108T085500
@@ -97,7 +107,7 @@ DTSTAMP:20270108T090000Z
 UID:6a1c3f5baa0a5de1@zslpoznan.mobidziennik-calendar
 DESCRIPTION:Nauczyciel: Natunewicz Marta\nKlasa/grupa: 3 PT\nNumer lekcji:
   4
-LOCATION:209 polonistyczna
+LOCATION:19
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
